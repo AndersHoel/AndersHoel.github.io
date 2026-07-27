@@ -51,7 +51,7 @@ params:
     # Bio supports Markdown: [links](https://...) and <br> for line breaks.
     subtitle: "I'm a PhD student in the [Laboratory for Information and Decision Systems (LIDS)](https://lids.mit.edu/) at MIT, advised by [Stephen Bates](https://stephenbates19.github.io/). I work on statistical methods for reliable machine learning — including uncertainty quantification, conformal prediction, and trustworthy decision-making with AI systems.
 <br><br>
-I'm originally from Norway, and before returning to research I spent several years as a technical consultant at PwC, working on transport and power-grid optimisation. Outside of work, I love running and anything Tolkien."
+I'm originally from Norway, and before returning to research I spent several years as a Data&AI management consultant at PwC, working on transport and power-grid optimisation. Outside of work, I love running and anything Tolkien."
     imageUrl: "profile.jpg"      # replace static/profile.jpg with your own photo (square works best)
     imageWidth: 220
     imageHeight: 220
